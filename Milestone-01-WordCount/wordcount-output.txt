@@ -1,0 +1,6 @@
+hadoop	3
+hello	3
+is	1
+mapreduce	1
+powerful	1
+world	2

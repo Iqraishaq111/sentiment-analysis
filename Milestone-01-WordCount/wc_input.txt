@@ -1,0 +1,5 @@
+hello hadoop
+hello world
+hadoop is powerful
+hello mapreduce
+hadoop world
